@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto Slab', serif;
+    line-height: 1.6;
+    color: #000000;
+    background-color: #f4f6f7;
+    padding: 40px 0;
+}
+
+header, main, footer {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px 40px;
+}
+
+mark {
+    background-color: #e8dbfa;
+    color: #000000;
+    padding: 2px 4px;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 0;
+}
+
+header h1, main h2, main h3, aside h3 {
+    text-align: center;
+    color: #000000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+header nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 15px 0;
+    border-bottom: 2px solid #000000;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 5px 20px;
+    border-right: 1px solid #000000;
+    transition: color 0.3s ease;
+}
+
+header nav ul li:first-child a {
+    border-left: 1px solid #000000;
+}
+
+header nav ul li a:hover {
+    color: #555555;
+}
+
+main section, main article {
+    padding: 30px 0;
+    margin-bottom: 20px;
+}
+
+main h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 8px;
+}
+
+#biography figure, main article figure {
+    float: left;
+    margin-right: 25px;
+    margin-bottom: 15px;
+    max-width: 320px;
+}
+
+#biography figure img, main article figure img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #000000;
+    padding: 5px;
+    background-color: #fff;
+}
+
+#biography figcaption, main article figcaption {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #000000;
+    text-align: center;
+    margin-top: 8px;
+}
+
+main p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #000000;
+}
+
+blockquote {
+    clear: both;
+    background-color: #f8f9fa;
+    border-left: 5px solid #000000;
+    padding: 20px;
+    margin: 25px 0;
+    font-style: italic;
+}
+
+blockquote cite {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    font-style: normal;
+    margin-top: 10px;
+    color: #000000;
+}
+
+#team ol, main ol {
+    padding-left: 20px;
+}
+
+#team ol > li, main ol > li {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+#team ul, main ol ul {
+    list-style-type: circle;
+    padding-left: 25px;
+    margin-top: 8px;
+    font-weight: normal;
+}
+
+#team ul li, main ol ul li {
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.photo-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.photo-grid figure {
+    flex: 1;
+    text-align: center;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    border: 1px solid #000000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+}
+
+table, th, td {
+    border: 1px solid #000000;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    color: #000000;
+}
+
+th {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+}
+
+aside {
+    background-color: #e6e8ea;
+    border: 1px dashed #95a5a6;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 4px;
+}
+
+aside h3 {
+    color: #000000;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+aside p {
+    font-size: 0.95rem;
+    text-align: justify;
+    color: #333333;
+}
+
+footer {
+    text-align: center;
+    border-top: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    margin-top: 40px;
+    padding: 15px 0;
+}
+
+footer p {
+    font-size: 0.85rem;
+    color: #000000;
+}
+
+footer p span {
+    display: inline-block;
+    border-right: 1px solid #000000;
+    padding: 0 12px;
+}
+
+footer p span:last-child {
+    border-right: none;
+}
