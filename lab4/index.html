@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест: Умовні конструкції та цикли — Варіант 17</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>ТЕСТ: ОСНОВИ JAVASCRIPT — УМОВНІ КОНСТРУКЦІЇ ТА ЦИКЛИ</h1>
+    <p class="student-info">
+      Студент: <span id="studentInfo">—</span>
+    </p>
+  </header>
+
+  <main>
+
+    <section id="screen-register" class="screen">
+      <h2>Реєстрація перед тестом</h2>
+      <form id="registerForm" novalidate>
+
+        <div class="form-group">
+          <label for="username">Ваше ім'я та прізвище:</label>
+          <input type="text" id="username" name="username"
+                 placeholder="Наприклад: Іван Петренко"
+                 required minlength="3">
+          <span class="error-msg" id="usernameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="group">Група:</label>
+          <input type="text" id="group" name="group"
+                 placeholder="Наприклад: ІО-21" required>
+          <span class="error-msg" id="groupError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="difficulty">Рівень складності:</label>
+          <select id="difficulty" name="difficulty" required>
+            <option value="">— Оберіть рівень —</option>
+            <option value="easy">Початковий</option>
+            <option value="medium">Середній</option>
+            <option value="hard">Складний</option>
+          </select>
+          <span class="error-msg" id="difficultyError"></span>
+        </div>
+
+        <button type="submit" class="btn-primary">Почати тест</button>
+      </form>
+    </section>
+
+    <section id="screen-quiz" class="screen hidden">
+      <div class="quiz-topbar">
+        <div id="progress">Питання 1 з 10</div>
+        <div id="scoreLive">Бали: 0</div>
+      </div>
+
+      <div id="questionContainer"></div>
+
+      <div class="quiz-controls">
+        <button id="nextBtn" class="btn-primary" disabled>Далі →</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen hidden">
+      <h2>Результат тесту</h2>
+      <p id="resultText" class="result-text"></p>
+      <div id="resultDetails"></div>
+
+      <h3>Історія попередніх спроб</h3>
+      <div id="history"></div>
+
+      <button id="restartBtn" class="btn-primary">Пройти ще раз</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Лабораторна робота №4 · JavaScript · DOM · Об'єкти · Варіант 17</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
